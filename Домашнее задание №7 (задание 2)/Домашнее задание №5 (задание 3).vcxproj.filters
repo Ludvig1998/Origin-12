@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Figure">
+      <UniqueIdentifier>{973d1cc9-8d2f-44ef-a9c9-e2514ed7dfba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Triangle">
+      <UniqueIdentifier>{378e78b3-10d1-4c07-ab40-584c84388853}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quadrilateral">
+      <UniqueIdentifier>{c30a4148-32b9-48fa-966c-737016928c54}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Right_triangle">
+      <UniqueIdentifier>{ceb3f25d-065f-4d84-970e-3b86d39bcedf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Isosceles_triangle">
+      <UniqueIdentifier>{657e5807-08f8-48f1-b6e0-219f237d9bbc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Equilateral_triangle">
+      <UniqueIdentifier>{c92e603f-804f-4449-83d5-013b108c83d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Parallelogram">
+      <UniqueIdentifier>{6b7e5d4a-9107-45a2-b88f-06b4a4058db6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rectangle">
+      <UniqueIdentifier>{4e6f3afa-6758-4c27-8e46-b2e59a91f26f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Square">
+      <UniqueIdentifier>{90b64997-ff6f-4ad6-805d-b1dbeb2ede78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rhombus">
+      <UniqueIdentifier>{9c8a5fc1-582f-4756-9481-fc3ffb3514f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Class Error">
+      <UniqueIdentifier>{c88e4a72-4bcb-4c96-afa3-d22295783cfe}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Домашнее задание №5 (задание 3).cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="Figure.cpp">
+      <Filter>Figure</Filter>
+    </ClCompile>
+    <ClCompile Include="Triangle.cpp">
+      <Filter>Triangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Quadrilateral.cpp">
+      <Filter>Quadrilateral</Filter>
+    </ClCompile>
+    <ClCompile Include="Right_triangle.cpp">
+      <Filter>Right_triangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Isosceles_triangle.cpp">
+      <Filter>Isosceles_triangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Equilateral_triangle.cpp">
+      <Filter>Equilateral_triangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Parallelogram.cpp">
+      <Filter>Parallelogram</Filter>
+    </ClCompile>
+    <ClCompile Include="Rectangle.cpp">
+      <Filter>Rectangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Square.cpp">
+      <Filter>Square</Filter>
+    </ClCompile>
+    <ClCompile Include="Rhombus.cpp">
+      <Filter>Rhombus</Filter>
+    </ClCompile>
+    <ClCompile Include="Class_Error.cpp">
+      <Filter>Class Error</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Figure.h">
+      <Filter>Figure</Filter>
+    </ClInclude>
+    <ClInclude Include="Triangle.h">
+      <Filter>Triangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Quadrilateral.h">
+      <Filter>Quadrilateral</Filter>
+    </ClInclude>
+    <ClInclude Include="Right_triangle.h">
+      <Filter>Right_triangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Isosceles_triangle.h">
+      <Filter>Isosceles_triangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Equilateral_triangle.h">
+      <Filter>Equilateral_triangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Parallelogram.h">
+      <Filter>Parallelogram</Filter>
+    </ClInclude>
+    <ClInclude Include="Rectangle.h">
+      <Filter>Rectangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Square.h">
+      <Filter>Square</Filter>
+    </ClInclude>
+    <ClInclude Include="Rhombus.h">
+      <Filter>Rhombus</Filter>
+    </ClInclude>
+    <ClInclude Include="Class_Error.h">
+      <Filter>Class Error</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
